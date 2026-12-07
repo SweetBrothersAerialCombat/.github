@@ -6,8 +6,8 @@ Resources for IL-2 Great Battles and IL-2 Korea: new maps made from real places,
 
 | | Latest | |
 |---|---|---|
-| **IL-2 Map Installer**<br>Installs our maps into your game folder, keeps them up to date and removes old versions. No Mods mode needed. | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/map-installer?label=&color=2b6cb0)](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest) |
-| **Askeborg VR Overlay**<br>An overlay for VR flight sims on Windows (OpenXR). | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/vr-overlay?label=&color=2b6cb0)](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest) |
+| **IL-2 Map Installer**<br>Installs our maps into your game folder, keeps them up to date and removes old versions. No Mods mode needed. | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/map-installer?label=&color=2b6cb0&cacheSeconds=3600)](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest) |
+| **Askeborg VR Overlay**<br>An overlay for VR flight sims on Windows (OpenXR). | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/vr-overlay?label=&color=2b6cb0&cacheSeconds=3600)](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest) |
 
 Windows SmartScreen may warn that a download isn't recognised: choose **More info → Run anyway**. Every release lists its file's SHA-256.
 

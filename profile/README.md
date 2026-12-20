@@ -12,10 +12,11 @@ Resources for IL-2 Great Battles and IL-2 Korea: new maps made from real places,
 |---|---|---|
 | **IL-2 Map Installer**<br>Installs our maps into your game folder, keeps them up to date and removes old versions. No Mods mode needed. | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/map-installer?label=&color=2b6cb0&cacheSeconds=3600)](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/map-installer/releases/latest) |
 | **Askeborg VR Overlay**<br>An overlay for VR flight sims on Windows (OpenXR). | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/vr-overlay?label=&color=2b6cb0&cacheSeconds=3600)](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/vr-overlay/releases/latest) |
+| **IL-2 Telemetry Board**<br>Pages of gauges from the game's own telemetry: in VR through the overlay, on the screen over the game, or in any browser. No Mods mode needed. | [![Latest](https://img.shields.io/github/v/release/SweetBrothersAerialCombat/telemetry-board?label=&color=2b6cb0&cacheSeconds=3600)](https://github.com/SweetBrothersAerialCombat/telemetry-board/releases/latest) | [Download](https://github.com/SweetBrothersAerialCombat/telemetry-board/releases/latest) |
 
-| IL-2 Map Installer | Askeborg VR Overlay |
-|---|---|
-| [![The map installer's window](https://raw.githubusercontent.com/SweetBrothersAerialCombat/map-installer/main/images/window-wwii.png)](https://github.com/SweetBrothersAerialCombat/map-installer) | [![The overlay's search panel in VR](https://raw.githubusercontent.com/SweetBrothersAerialCombat/vr-overlay/main/images/search.jpg)](https://github.com/SweetBrothersAerialCombat/vr-overlay) |
+| IL-2 Map Installer | Askeborg VR Overlay | IL-2 Telemetry Board |
+|---|---|---|
+| [![The map installer's window](https://raw.githubusercontent.com/SweetBrothersAerialCombat/map-installer/main/images/window-wwii.png)](https://github.com/SweetBrothersAerialCombat/map-installer) | [![The overlay's search panel in VR](https://raw.githubusercontent.com/SweetBrothersAerialCombat/vr-overlay/main/images/search.jpg)](https://github.com/SweetBrothersAerialCombat/vr-overlay) | [![A board of gauges: speed, RPM and boost dials, altitude, climb and G](https://raw.githubusercontent.com/SweetBrothersAerialCombat/telemetry-board/main/images/board.png)](https://github.com/SweetBrothersAerialCombat/telemetry-board) |
 
 Windows SmartScreen may warn that a download isn't recognised: choose **More info → Run anyway**. Every release lists its file's SHA-256.
 

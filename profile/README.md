@@ -2,7 +2,7 @@
 
 Resources for IL-2 Great Battles and IL-2 Korea: new maps made from real places, campaigns, and tools for players.
 
-**[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/uX4tx2kNBy)**
+**[swebro.com](https://www.swebro.com)** · **[Discord](https://discord.gg/uX4tx2kNBy)** · **[Facebook](https://www.facebook.com/swebroaerialcombat)**
 
 ![A Bf 109 firing its guns over the sea](https://raw.githubusercontent.com/SweetBrothersAerialCombat/.github/main/profile/images/bf109-firing.jpg)
 
@@ -48,4 +48,4 @@ Our maps are new landscapes for IL-2 Great Battles, built from open map data. Th
 
 ## Fly with us
 
-Find our servers and pilots at [www.swebro.com](https://www.swebro.com), and join us on [Discord](https://discord.gg/uX4tx2kNBy) for help or to fly together.
+Find our servers and pilots at [www.swebro.com](https://www.swebro.com), and join us on [Discord](https://discord.gg/uX4tx2kNBy) for help or to fly together. News and pictures are on [Facebook](https://www.facebook.com/swebroaerialcombat).
